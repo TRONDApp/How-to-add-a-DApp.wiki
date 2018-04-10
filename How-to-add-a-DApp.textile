@@ -1,0 +1,9 @@
+How to add a DApp  
+
+The procedure is as follows: 
+1、Click the button “Submit a DApp" 
+2、Enter the information about your DApp 
+3、Required information includes DAppName, DAppAuthor, DAppBrief, DApp_GitHub, DAppStatus 
+4、The rest is optional information.  
+
+Upon successful submission of your DApp, for help or further information, please contact us through TRONDApp@tron.network
