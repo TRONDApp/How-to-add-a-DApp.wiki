@@ -9,7 +9,9 @@ The procedure is as follows: 
 Upon successful submission of your DApp, for help or further information, please contact us through TRONDApp@tron.network
 
 
+
 自助添加TRON DApp的步骤
+
 1、点击”submit a DApp”按钮，进入提交DApp页面
 2、输入DApp信息
 3、需要完善的DApp必填信息包括，名称、作者、一句话简介、GitHub链接、DApp状态；
