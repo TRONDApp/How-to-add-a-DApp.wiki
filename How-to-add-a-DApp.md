@@ -6,7 +6,7 @@ The overall process is as follows:
 3、The required info include DAppName, DAppAuthor, DAppBrief, DApp_GitHub, DAppStatus
 4、The rest info are optional
 
-## After the DApp is successfully submitted, if you have any question you can send an email to TRONDApp@tron.network.  
+# After the DApp is successfully submitted, if you have any question you can send an email to TRONDApp@tron.network.  
  
 
 自助添加TRON DApp的步骤
