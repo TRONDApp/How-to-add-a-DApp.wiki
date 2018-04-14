@@ -4,7 +4,7 @@ The procedure is as follows: 
 3、Required information includes DAppName, DAppAuthor, DAppBrief, DApp_GitHub, DAppStatus 
 4、The rest is optional information.  
 
-Upon successful submission of your DApp, for help or further information, please contact us through TRONDApp@tron.network
+TRON technical team will verify your DApp after sucessful submission. Once your project is verified,they will be listed on the webiste. If you need help or have further questions, please contact us through TRONDApp@tron.network.
 
 
 
@@ -14,4 +14,4 @@ Upon successful submission of your DApp, for help or further information, please
 3、需要完善的DApp必填信息包括，名称、作者、一句话简介、GitHub链接、DApp状态；
 4、其他选填信息，您可以按照需要选择填写
 
-提交DApp成功后，若有疑问或需要帮助，可以发邮件到TRONDApp@tron.network
+提交DApp成功后，TRON技术团队会对您提交的作品进行审核，审核通过后会出现在DApp（或Event）列表里。若有疑问或需要帮助，可以发邮件到TRONDApp@tron.network.
