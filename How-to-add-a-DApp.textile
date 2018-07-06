@@ -1,7 +1,7 @@
 The procedure is as follows: 
 1、Click the button “Submit a DApp" 
 2、Enter the information about your DApp 
-3、Required information includes DAppName, DAppAuthor, DAppBrief, DApp_GitHub, DAppStatus 
+3、Required information includes DAppName, DAppAuthor, Tagline, DAppStatus ...
 4、The rest is optional information.  
 
 TRON technical team will verify your DApp after sucessful submission. Once your project is verified,they will be listed on the webiste. If you need help or have further questions, please contact us through TRONDApp@tron.network.
@@ -11,7 +11,7 @@ TRON technical team will verify your DApp after sucessful submission. Once your 
 自助添加TRON DApp的步骤:
 1、点击”submit a DApp”按钮，进入提交DApp页面
 2、输入DApp信息
-3、需要完善的DApp必填信息包括，名称、作者、一句话简介、GitHub链接、DApp状态；
+3、需要完善的DApp必填信息包括，名称、作者、一句话简介、DApp状态等；
 4、其他选填信息，您可以按照需要选择填写
 
 提交DApp成功后，TRON技术团队会对您提交的作品进行审核，审核通过后会出现在DApp（或Event）列表里。若有疑问或需要帮助，可以发邮件到TRONDApp@tron.network.
